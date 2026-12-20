@@ -1,0 +1,3 @@
+- insert:
+    - id: trajectory-analysis
+      name: 'dsh-trajectory-analysis'

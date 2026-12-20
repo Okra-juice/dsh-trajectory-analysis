@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Trajectory analysis",
+    "description": "Adds a Trajectory analysis view to a conversation: pan and zoom the time axis, click or drag to inspect records, filter the axis to dates with user conversations, jump to a turn start and see per-turn cost estimates, distinguish subagent input and output in a separate lane, choose a time range, and write the model thinking, tool calls, actions, and per-turn cost estimates to a Chinese text file in a chosen folder."
+  }
+}

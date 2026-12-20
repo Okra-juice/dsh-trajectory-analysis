@@ -1,0 +1,43 @@
+{
+  "name": "dsh-trajectory-analysis",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "Okra-juice",
+  "description": "轨迹分析插件：为 DSH 会话添加时间轴轨迹视图，支持日期筛选、每轮金额估算、子代理输入/输出泳道和中文文本导出。",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Okra-juice/dsh-trajectory-analysis.git"
+  },
+  "homepage": "https://github.com/Okra-juice/dsh-trajectory-analysis#readme",
+  "bugs": {
+    "url": "https://github.com/Okra-juice/dsh-trajectory-analysis/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
